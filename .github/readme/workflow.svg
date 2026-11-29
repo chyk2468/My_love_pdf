@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" width="1000" height="350">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#22d3ee"/></marker>
+<radialGradient id="dot"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<style>
+.f{fill:none;stroke:#22d3ee;stroke-width:2.4;stroke-dasharray:8 7;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-30}}
+.p{animation:glow 4.5s ease-in-out infinite;stroke-opacity:.45}
+@keyframes glow{0%,100%{stroke-opacity:.45;stroke-width:2}12%{stroke-opacity:1;stroke-width:3.5}30%{stroke-opacity:.45;stroke-width:2}}
+.n{font:600 14.5px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#e6edf3}
+.k{font:700 12px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#0d1117}
+.h{font:700 13px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#8b949e;letter-spacing:3px}
+</style>
+</defs>
+<rect width="1000" height="350" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text class="h" x="40" y="36">WORKFLOW</text>
+<rect x="40" y="44" width="70" height="3" rx="2" fill="#2563eb"><animate attributeName="width" values="20;110;20" dur="4s" repeatCount="indefinite"/></rect>
+<path class="f" d="M250,112 L389,112" marker-end="url(#ar)"/><path class="f" d="M605,112 L744,112" marker-end="url(#ar)"/><path class="f" d="M855,154 L855,214" marker-end="url(#ar)"/><path class="f" d="M750,262 L611,262" marker-end="url(#ar)"/>
+<circle r="9" fill="url(#dot)"><animateMotion dur="4.5s" repeatCount="indefinite" path="M145,112 L500,112 L855,112 L855,262 L500,262"/></circle>
+<g><rect x="40" y="70" width="210" height="84" rx="14" fill="#161b22" stroke="#2563eb" stroke-width="2" class="p" style="animation-delay:0.00s"/>
+<circle cx="56" cy="70" r="12" fill="#2563eb"/><text class="k" x="56" y="74" text-anchor="middle">1</text><text class="n" x="145" y="117" text-anchor="middle">Upload PDF</text></g><g><rect x="395" y="70" width="210" height="84" rx="14" fill="#161b22" stroke="#22d3ee" stroke-width="2" class="p" style="animation-delay:0.90s"/>
+<circle cx="411" cy="70" r="12" fill="#22d3ee"/><text class="k" x="411" y="74" text-anchor="middle">2</text><text class="n" x="500" y="117" text-anchor="middle">Choose tool</text></g><g><rect x="750" y="70" width="210" height="84" rx="14" fill="#161b22" stroke="#2563eb" stroke-width="2" class="p" style="animation-delay:1.80s"/>
+<circle cx="766" cy="70" r="12" fill="#2563eb"/><text class="k" x="766" y="74" text-anchor="middle">3</text><text class="n" x="855" y="117" text-anchor="middle">Merge / split / compress</text></g><g><rect x="750" y="220" width="210" height="84" rx="14" fill="#161b22" stroke="#22d3ee" stroke-width="2" class="p" style="animation-delay:2.70s"/>
+<circle cx="766" cy="220" r="12" fill="#22d3ee"/><text class="k" x="766" y="224" text-anchor="middle">4</text><text class="n" x="855" y="258" text-anchor="middle">Or convert to Word /</text><text class="n" x="855" y="276" text-anchor="middle">Excel</text></g><g><rect x="395" y="220" width="210" height="84" rx="14" fill="#161b22" stroke="#2563eb" stroke-width="2" class="p" style="animation-delay:3.60s"/>
+<circle cx="411" cy="220" r="12" fill="#2563eb"/><text class="k" x="411" y="224" text-anchor="middle">5</text><text class="n" x="500" y="267" text-anchor="middle">Download result</text></g>
+</svg>
